@@ -1,4 +1,4 @@
-# All ML Algorithm Implementation
+# Implementation of all classical ML Algorithms 
 
 This repository contains implementations of **classical machine learning algorithms** on a **single standardized dataset**. The goal is to demonstrate and compare different ML algorithms using the same data preprocessing pipeline and evaluation metrics.
 
